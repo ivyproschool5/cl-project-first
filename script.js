@@ -1,4 +1,4 @@
-const button = document.getElementById('contact-btn');
+const button = document.getElementById('super-broken-button');
 
 button.addEventListener('click', function() {
     console.log('Button clicked!');
